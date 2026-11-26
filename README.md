@@ -53,7 +53,7 @@ maleta-digital-da-fiscalizacao/
 │   ├── DESIGN.md               # Especificação do design system
 │   ├── MELHORIAS.md            # Plano de melhorias v1
 │   └── MELHORIAS-v2.md         # Plano de melhorias v2
-├── CLAUDE.md                   # Guia para Claude Code
+├── AGENTS.md                   # Guia para os agentes (Claude Code, Antigravity)
 ├── README.md                   # Este arquivo
 └── .gitignore
 ```

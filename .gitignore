@@ -24,3 +24,6 @@ node_modules/
 # Variáveis de ambiente
 .env
 .env.*
+
+# Junction do Claude Code para .agents/skills (recriar por clone)
+.claude/skills

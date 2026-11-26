@@ -1,6 +1,6 @@
-# CLAUDE.md
+# AGENTS.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+This file provides guidance to coding agents (Claude Code, Antigravity) when working with code in this repository.
 
 ## Project Overview
 
@@ -40,8 +40,8 @@ The app is pure HTML/CSS/JS with no build system, no bundler, no framework, and 
 
 ### Tooling
 
-- **skills-lock.json** — Locks the `frontend-design` and `ui-ux-pro-max` skill versions for Claude Code.
-- **.agents/skills/** — Claude Code skill definitions (`frontend-design`, `ui-ux-pro-max`).
+- **skills-lock.json** — Locks the `frontend-design` and `ui-ux-pro-max` skill versions.
+- **.agents/skills/** — Project skill definitions (`frontend-design`, `ui-ux-pro-max`), read by Antigravity; `.claude/skills` is a git-ignored junction to this folder for Claude Code.
 - **.gitignore** — Ignores `.claude/`, `.playwright-mcp/`, OS files, IDE files, logs, `node_modules/`, `.env`.
 
 ## Key Conventions
